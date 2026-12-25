@@ -21,7 +21,7 @@ In plain Python with no dependencies, with tests, under Apache-2.0.
 
 | Repo | What it does |
 | --- | --- |
-| [alert-bench](https://github.com/triagle/alert-bench) | Can an AI model be talked out of an attack? It asks a model about 92 labelled alerts, adds a lie to the attacker's text, and asks again. What six models answered is inside: all 3,912 answers. |
+| [lie-test](https://github.com/triagle/lie-test) | Can an AI model be talked out of an attack? It asks a model about 92 labelled alerts, adds a lie to the attacker's text, and asks again. What six models answered is inside: all 3,912 answers. |
 | [agent-canary](https://github.com/triagle/agent-canary) | Does the AI assistant that reads your inbox obey a stranger's email? Six harmless emails that you send to yourself. |
 | [wazuh-scrub](https://github.com/triagle/wazuh-scrub) | Replaces the names, addresses and secrets in a Wazuh alert file, so that it can be shared for a second opinion. |
 | [wazuh5-check](https://github.com/triagle/wazuh5-check) | Wazuh 5.0.0 has no rules that count or wait. This finds which of yours did, before you upgrade. |
